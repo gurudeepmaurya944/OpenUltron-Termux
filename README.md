@@ -1,2 +1,2 @@
-# OpenUltron-Website
+# OpenUltron-Termux
 Offline AI Assistant for Android
