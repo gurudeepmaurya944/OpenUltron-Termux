@@ -1,0 +1,6 @@
+llama.cpp/
+models/
+index.html.bak
+OpenUltron-Termux/
+__pycache__/
+*.pyc
