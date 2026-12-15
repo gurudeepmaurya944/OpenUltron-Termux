@@ -36,5 +36,13 @@ LAUNCHER
 chmod +x "$PREFIX/bin/ultron"
 chmod +x "$ROOT/install.sh"
 
+touch "$HOME/.bashrc"
+sed -i '/# OpenUltron green terminal prompt/d; /Gurudeep@OpenUltron/d' "$HOME/.bashrc"
+cat >> "$HOME/.bashrc" <<'PROMPT'
+
+# OpenUltron green terminal prompt
+export PS1='\[\033[1;32m\]Gurudeep@OpenUltron:\w\$ \[\033[0m\]'
+PROMPT
+
 echo "ULTRON installation completed!"
 echo "Run: ultron"
