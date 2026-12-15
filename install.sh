@@ -44,5 +44,7 @@ cat >> "$HOME/.bashrc" <<'PROMPT'
 export PS1='\[\033[1;32m\]Gurudeep@OpenUltron:\w\$ \[\033[0m\]'
 PROMPT
 
+export PS1='\[\033[1;32m\]Gurudeep@OpenUltron:\w\$ \[\033[0m\]' 
+
 echo "ULTRON installation completed!"
 echo "Run: ultron"
