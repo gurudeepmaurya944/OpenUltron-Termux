@@ -1,110 +1,56 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OpenUltron | AI Assistant</title>
+<meta name="theme-color" content="#080808">
+<title>OpenUltron-Termux | APK Downloads</title>
 <style>
 *{box-sizing:border-box}
-body{
-  margin:0;
-  font-family:Arial,sans-serif;
-  background:#080808;
-  color:white;
-  text-align:center;
-}
-header{
-  padding:22px;
-  border-bottom:1px solid #292929;
-  color:#ff3030;
-  font-size:25px;
-  font-weight:bold;
-}
-.hero{padding:75px 20px 55px}
-h1{font-size:42px;margin:10px}
-h1 span{color:#ff3030}
-p{color:#bbb;line-height:1.7}
-.hero p{max-width:600px;margin:18px auto}
-.btn{
-  display:inline-block;
-  background:#e52323;
-  color:white;
-  padding:15px 28px;
-  border-radius:8px;
-  text-decoration:none;
-  font-weight:bold;
-  margin-top:20px;
-}
-section{padding:35px 20px}
-h2{color:#ff4545}
-.features{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:15px;
-  max-width:900px;
-  margin:25px auto;
-}
-.item{
-  background:#151515;
-  border:1px solid #333;
-  border-radius:12px;
-  padding:22px;
-}
-.item h3{color:#ff4545}
-footer{
-  padding:25px;
-  border-top:1px solid #292929;
-  color:#888;
-}
+body{margin:0;background:#080808;color:white;font-family:Arial,sans-serif}
+header{text-align:center;padding:22px;border-bottom:2px solid #ff2525;font-size:28px;font-weight:bold}
+header span,h1 span{color:#ff2525}
+.hero{text-align:center;padding:55px 18px 30px}
+h1{font-size:clamp(32px,7vw,48px)}
+.hero p,.meta{color:#bbb;line-height:1.7}
+.apps{max-width:900px;margin:auto;padding:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.app{background:#171717;border:2px solid #ff2525;border-radius:16px;padding:25px;text-align:center}
+.dolphy{border-color:#168cff}
+.icon{width:75px;height:75px;margin:auto;background:#390d0d;border-radius:20px;display:grid;place-items:center;color:#ff3030;font-size:38px;font-weight:bold}
+.dolphy .icon{background:#082d54;color:#58baff}
+h2{font-size:27px}
+.version{color:#ffe600;font-size:20px;font-weight:bold}
+.btn{display:block;margin-top:20px;padding:16px 10px;background:#d71919;color:white;text-decoration:none;border-radius:10px;font-weight:bold}
+.dolphy .btn{background:#0867d9}
+footer{text-align:center;padding:25px;color:#888;border-top:1px solid #333;margin-top:30px}
+footer a{color:white}
 </style>
 </head>
 <body>
-
-<header>OPENULTRON</header>
-
-<div class="hero">
-  <h1>Meet <span>ULTRON</span></h1>
-  <p>Your Offline AI Assistant for Android.
-  Chat, voice interaction and AI features,
-  powered by a local AI model.</p>
-  <a class="btn" href="https://github.com/gurudeepmaurya944/OpenUltron-Termux/releases/download/ultron-build-84/app-release.apk">
-    Download ULTRON Build 84 APK
-  </a>
-  <p>Android App | Offline AI Assistant</p>
-</div>
-
-<section>
-  <h2>Features</h2>
-  <div class="features">
-    <div class="item">
-      <h3>Offline AI</h3>
-      <p>Run the AI model locally on your Android device.</p>
-    </div>
-    <div class="item">
-      <h3>AI Chat</h3>
-      <p>Chat with ULTRON using a simple interface.</p>
-    </div>
-    <div class="item">
-      <h3>Voice Assistant</h3>
-      <p>Talk to ULTRON using voice commands.</p>
-    </div>
-    <div class="item">
-      <h3>Privacy</h3>
-      <p>Your local AI conversations can run on your device.</p>
-    </div>
-  </div>
+<header>OPEN<span>ULTRON</span>-TERMUX</header>
+<section class="hero">
+<h1>Android <span>APK</span> Downloads</h1>
+<p>Download your Android applications.</p>
 </section>
-
-<section>
-  <h2>About ULTRON</h2>
-  <p>OpenUltron is an Android AI assistant project.</p>
+<section class="apps">
+<article class="app">
+<div class="icon">U</div>
+<h2>ULTRON</h2>
+<div class="version">Build 84 · Version 1.17</div>
+<p class="meta">Offline AI Assistant · Android 8+</p>
+<a class="btn" href="https://github.com/gurudeepmaurya944/OpenUltron-Termux/releases/download/ultron-build-84/app-release.apk">Download ULTRON Build 84 APK</a>
+</article>
+<article class="app dolphy">
+<div class="icon">D</div>
+<h2>DOLPHY</h2>
+<div class="version">Version 2.6</div>
+<p class="meta">Android Application</p>
+<a class="btn" href="https://github.com/gurudeepmaurya944/OpenUltron-Termux/releases/download/dolphy-2.6/DOLPHY.apk">Download DOLPHY APK</a>
+</article>
 </section>
-
 <footer>
-  © 2026 OpenUltron. All rights reserved.
+<a href="https://github.com/gurudeepmaurya944/OpenUltron-Termux/releases">All Releases</a>
+<p>© 2027 OpenUltron-Termux</p>
 </footer>
-
 </body>
 </html>
-
